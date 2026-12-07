@@ -61,6 +61,7 @@ Feel free to explore, learn from my code, or even suggest improvements....!!!
 | ------- |
 | [0048-rotate-image](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0050-powx-n) |
+| [0168-excel-sheet-column-title](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0412-fizz-buzz) |
@@ -117,6 +118,7 @@ Feel free to explore, learn from my code, or even suggest improvements....!!!
 ## String
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sumit190206/DSA-JAVA-/tree/master/0345-reverse-vowels-of-a-string) |
